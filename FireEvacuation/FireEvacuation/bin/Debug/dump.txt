@@ -1,0 +1,27 @@
+Fail  Evacuee: 123  Node: 19 -> Edge: 103
+Fail  Evacuee: 123  Node: 19 -> Edge: 103
+Success  Evacuee: 123  Node:19 -> Edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Fail Evacuee: 123Across edge: 103
+Success Evacuee: 123Across edge: 103
+Fail  Evacuee: 123-> Node: 104
+Success  Evacuee: 123-> Node: 104
+Fail  Evacuee: 123  Node: 104 -> Edge: 105
+Fail  Evacuee: 123  Node: 104 -> Edge: 105
+Success  Evacuee: 123  Node:104 -> Edge: 105
+Success Evacuee: 123Across edge: 105
+Success Evacuee: 123Across edge: 105
+Success Evacuee: 123Across edge: 105
+Success Evacuee: 123Across edge: 105
+Success Evacuee: 123Across edge: 105
+Success  Evacuee: 123-> Node: 21
+Success  Evacuee: 123  Node:21 -> Edge: 109
+Success  Evacuee: 123-> Node: 146

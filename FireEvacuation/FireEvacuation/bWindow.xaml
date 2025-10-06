@@ -1,0 +1,26 @@
+﻿<Window x:Name="Bwindow" x:Class="FireEvacuation.bWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FireEvacuation"
+        mc:Ignorable="d"
+        Title="Toggle Behaviour" Height="200" Width="800" ResizeMode="NoResize">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="80*"/>
+            <ColumnDefinition Width="187*"/>
+            <ColumnDefinition Width="267*"/>
+            <ColumnDefinition Width="267*"/>
+        </Grid.ColumnDefinitions>
+        <Label x:Name="bLevelTxt" Grid.Column="3"  Content="" Loaded="bLevelTxt_Loaded" BorderBrush="Black" Visibility="Visible" Margin="155,14,75,14" BorderThickness="1" Grid.Row="1"/>
+        <Button x:Name="CancelBtn" Content="Cancel" Background="White" Margin="103,15,24,16" Grid.Row="2" Grid.Column="1" Click="CancelBtn_Click" />
+        <Button x:Name="ConfirmBtn" Content="Confirm" Background="White" Margin="24,15,183,16" Grid.Row="2" Grid.Column="3" Click="ConfirmBtn_Click"/>
+        <Slider x:Name ="bSlider" Minimum="1" Maximum="10" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True" Loaded="bSlider_Loaded" ValueChanged="bSlider_ValueChanged" Grid.ColumnSpan="3" Margin="32,17,113,17" Grid.Row="1" Grid.Column="1"/>
+    </Grid>
+</Window>

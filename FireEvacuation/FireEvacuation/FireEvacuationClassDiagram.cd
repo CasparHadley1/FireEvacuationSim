@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="FireEvacuation.Simulation">
+    <Position X="8.75" Y="0.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>CRA3gQAgGqAAgEBEBgQFOlwGmgGAoACIoARSAEbAihE=</HashCode>
+      <FileName>Simulation.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.Edge">
+    <Position X="6" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>ACAEAACECAkAAEAIAAAAgAgCWCAACAAAIKACCAAQAAI=</HashCode>
+      <FileName>Edge.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.Node">
+    <Position X="11.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>ACAEAgAEAIEgAFQIAABAgAgCGCBgAAAIAUIKDAAAAFA=</HashCode>
+      <FileName>Node.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.Room">
+    <Position X="14.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAAAAAAAEAAAAMAAAAAAAAgAAgAAQCKAAAAAAI=</HashCode>
+      <FileName>Room.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.Evacuee">
+    <Position X="14.25" Y="4.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>EAYGAgEAQUgAEQEAAUIFhAQVAgEIAAQAAUAASAQAAAk=</HashCode>
+      <FileName>Evacuee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.Student">
+    <Position X="16.75" Y="6.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAAQAAAAAAAAEAJAIABEEADAEAAAAAAAAAQAAAAAg=</HashCode>
+      <FileName>Student.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.Staff">
+    <Position X="11.75" Y="8.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAEAAAAAAAAAACAAAQAQAAAAAAAAAgAAQAAAAAg=</HashCode>
+      <FileName>Staff.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FireEvacuation.MainWindow">
+    <Position X="16.5" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAMAAAAgAAAAAAAAAAAACAAIACIAACBCGIAggE=</HashCode>
+      <FileName>MainWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="FireEvacuation.ReportWindow">
+    <Position X="19.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAgAAAAAAAAAADABAgEIAigCAIAAAAAgAhCBgFgAAA=</HashCode>
+      <FileName>ReportWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="FireEvacuation.RoutesWindow">
+    <Position X="21.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAgAAAAAAAAAACAAAAAAAAAAAAAEAAAAA=</HashCode>
+      <FileName>RoutesWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="FireEvacuation.ShowRoutesWindow">
+    <Position X="21.5" Y="0.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAgAAAAAAAAAA=</HashCode>
+      <FileName>ShowRoutesWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="FireEvacuation.bWindow">
+    <Position X="23.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAACAAAAAAAAACCAAAAAAAAAAAAEQAABA=</HashCode>
+      <FileName>bWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
